@@ -1,0 +1,1 @@
+![](https://github.com/kamiliazainal/kamiliazainal.github.io/blob/master/islamic/static/images/icon-kaaba.png)
